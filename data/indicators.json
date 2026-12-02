@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-10-22",
+ "fetched_at": "2026-12-02",
  "countries": [
   "USA",
   "MEX",
@@ -11,8 +11,8 @@
    "label": "Water stress: freshwater withdrawn as % of available resources",
    "unit": "%",
    "source_short": "FAO AQUASTAT",
-   "source": "Food and Agriculture Organization, AQUASTAT data.",
-   "source_last_updated": "2026-10-08",
+   "source": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529",
+   "source_last_updated": "2026-11-11",
    "latest_year": 2022
   },
   "water_per_capita": {
@@ -20,8 +20,8 @@
    "label": "Renewable internal freshwater per person",
    "unit": "m\u00b3 per person",
    "source_short": "FAO AQUASTAT",
-   "source": "Food and Agriculture Organization, AQUASTAT data.",
-   "source_last_updated": "2026-10-08",
+   "source": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529",
+   "source_last_updated": "2026-11-11",
    "latest_year": 2022
   },
   "withdrawal_agriculture": {
@@ -29,8 +29,8 @@
    "label": "Freshwater withdrawals: agriculture",
    "unit": "% of total withdrawals",
    "source_short": "FAO AQUASTAT",
-   "source": "Food and Agriculture Organization, AQUASTAT data.",
-   "source_last_updated": "2026-10-08",
+   "source": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529",
+   "source_last_updated": "2026-11-11",
    "latest_year": 2022
   },
   "withdrawal_industry": {
@@ -38,8 +38,8 @@
    "label": "Freshwater withdrawals: industry",
    "unit": "% of total withdrawals",
    "source_short": "FAO AQUASTAT",
-   "source": "Food and Agriculture Organization, AQUASTAT data.",
-   "source_last_updated": "2026-10-08",
+   "source": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529",
+   "source_last_updated": "2026-11-11",
    "latest_year": 2022
   },
   "methane": {
@@ -47,8 +47,8 @@
    "label": "Methane emissions, excluding land use",
    "unit": "Mt CO2e",
    "source_short": "EDGAR (EU Joint Research Centre)",
-   "source": "EDGAR Community GHG Database (European Commission, Joint Research Centre, 2024) and IEA",
-   "source_last_updated": "2026-10-08",
+   "source": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024",
+   "source_last_updated": "2026-11-11",
    "latest_year": 2024
   },
   "disaster_displacement": {
@@ -56,8 +56,8 @@
    "label": "New internal displacements caused by disasters",
    "unit": "displacements",
    "source_short": "IDMC",
-   "source": "Internal Displacement Monitoring Centre (IDMC)",
-   "source_last_updated": "2026-10-08",
+   "source": "Internal Displacement Monitoring Centre (IDMC), uri: http://www.internal-displacement.org/",
+   "source_last_updated": "2026-11-11",
    "latest_year": 2023
   }
  },
